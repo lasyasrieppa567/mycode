@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Professional portfolio website showcasing experience, education, projects, skills, certifications, and contact details."
+  />
+  <title>Your Name | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="#home" class="logo">YourName<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+      <nav class="nav" id="navMenu">
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div>
+          <p class="badge">Open to Opportunities</p>
+          <h1>Hello, I am <span>Your Name</span></h1>
+          <p class="hero-text">
+            I am a <strong>Frontend/Full-Stack Developer</strong> passionate
+            about building clean, responsive, and user-focused web experiences.
+            This portfolio highlights my projects, work experience, education,
+            and technical strengths.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn secondary" href="resume.pdf" download>Download Resume</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Quick Highlights</h3>
+          <ul>
+            <li>2+ years building web products</li>
+            <li>Strong in JavaScript, React, and APIs</li>
+            <li>Experience across startups and teams</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Software Developer - ABC Technologies</h3>
+              <p class="time">Jan 2024 - Present</p>
+              <p>
+                Built responsive internal tools and customer-facing features,
+                improved UI performance, and collaborated with designers and
+                backend teams to ship releases faster.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Web Development Intern - XYZ Solutions</h3>
+              <p class="time">Jun 2023 - Dec 2023</p>
+              <p>
+                Developed reusable components, fixed production bugs, and wrote
+                API integration scripts to automate repetitive workflows.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section alt">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="cards two-col">
+          <article class="card">
+            <h3>Bachelor's Degree in Computer Science</h3>
+            <p>University Name</p>
+            <p class="time">2020 - 2024</p>
+            <p>Relevant coursework: DSA, DBMS, OS, Web Development.</p>
+          </article>
+          <article class="card">
+            <h3>High School</h3>
+            <p>School Name</p>
+            <p class="time">2018 - 2020</p>
+            <p>Focused on Mathematics and Computer Science.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>My Projects</h2>
+        <div class="cards three-col">
+          <article class="card project-card">
+            <h3>Project One</h3>
+            <p>
+              Short description of your project, the problem it solves, and key
+              technologies used.
+            </p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="links">
+              <a href="https://github.com/yourusername/project-one" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://project-one-demo.com" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <h3>Project Two</h3>
+            <p>
+              A concise summary of features, your contribution, and measurable
+              impact if available.
+            </p>
+            <div class="tags">
+              <span>JavaScript</span><span>API</span><span>Responsive UI</span>
+            </div>
+            <div class="links">
+              <a href="https://github.com/yourusername/project-two" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://project-two-demo.com" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <h3>Project Three</h3>
+            <p>
+              Mention what was challenging, how you solved it, and what you
+              learned from this project.
+            </p>
+            <div class="tags">
+              <span>Frontend</span><span>Performance</span><span>UX</span>
+            </div>
+            <div class="links">
+              <a href="https://github.com/yourusername/project-three" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://project-three-demo.com" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-wrap">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript (ES6+)</span>
+          <span>React</span>
+          <span>Node.js</span>
+          <span>Git & GitHub</span>
+          <span>REST APIs</span>
+          <span>Responsive Design</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <div class="container">
+        <h2>Certifications</h2>
+        <div class="cards two-col">
+          <article class="card">
+            <h3>JavaScript Certification</h3>
+            <p>Issuing Organization - 2025</p>
+          </article>
+          <article class="card">
+            <h3>Frontend Developer Certification</h3>
+            <p>Issuing Organization - 2024</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="contact-text">
+          Feel free to reach out for opportunities, collaboration, or just a
+          quick tech discussion.
+        </p>
+        <div class="contact-links">
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:youremail@example.com">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
